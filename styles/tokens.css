@@ -1,0 +1,148 @@
+/* LogicForge V2 Design System Tokens
+ * Dark theme is the default; light theme overrides under [data-theme="light"].
+ */
+
+:root {
+  color-scheme: dark;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.875rem;
+  --text-md: 0.9375rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.625rem;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  /* Layout Dimensions */
+  --sidebar-width: 248px;
+  --sidebar-collapsed-width: 68px;
+  --topbar-height: 58px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --ease-ui: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 120ms;
+  --dur-base: 180ms;
+
+  /* Surfaces (Dark Default) */
+  --bg-app: #0b0e14;
+  --bg-sidebar: #0f141d;
+  --bg-topbar: #0f141d;
+  --bg-surface: #141a25;
+  --bg-surface-elevated: #1a2230;
+  --bg-surface-hover: #1e2738;
+  --bg-input: #0d121b;
+  --bg-subtle: rgba(148, 163, 184, 0.08);
+
+  /* Borders */
+  --border-subtle: #1f2737;
+  --border-default: #283247;
+  --border-strong: #364460;
+
+  /* Text */
+  --text-primary: #e6edf7;
+  --text-secondary: #a2b0c6;
+  --text-muted: #7888a1;
+  --text-on-accent: #ffffff;
+
+  /* Brand Accents */
+  --accent-blue: #3b82f6;
+  --accent-blue-hover: #60a5fa;
+  --accent-blue-soft: rgba(59, 130, 246, 0.14);
+  --accent-blue-border: rgba(59, 130, 246, 0.36);
+
+  --accent-violet: #8b5cf6;
+  --accent-violet-hover: #a78bfa;
+  --accent-violet-soft: rgba(139, 92, 246, 0.14);
+  --accent-violet-border: rgba(139, 92, 246, 0.36);
+
+  /* Engineering / Feedback Semantics */
+  --sig-high: #10b981;
+  --sig-high-soft: rgba(16, 185, 129, 0.14);
+  --sig-low: #64748b;
+  --sig-unknown: #f59e0b;
+  --sig-unknown-soft: rgba(245, 158, 11, 0.14);
+  --sig-floating: #94a3b8;
+
+  --status-success: #10b981;
+  --status-success-soft: rgba(16, 185, 129, 0.14);
+  --status-warning: #f59e0b;
+  --status-warning-soft: rgba(245, 158, 11, 0.14);
+  --status-error: #ef4444;
+  --status-error-soft: rgba(239, 68, 68, 0.14);
+  --status-info: #3b82f6;
+  --status-info-soft: rgba(59, 130, 246, 0.14);
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.42);
+  --shadow-focus: 0 0 0 2px var(--bg-app), 0 0 0 4px var(--accent-blue);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg-app: #f4f6fa;
+  --bg-sidebar: #ffffff;
+  --bg-topbar: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #f8fafc;
+  --bg-surface-hover: #eef2f7;
+  --bg-input: #f8fafc;
+  --bg-subtle: rgba(15, 23, 42, 0.05);
+
+  --border-subtle: #e5e9f0;
+  --border-default: #d2dae6;
+  --border-strong: #b4c0d3;
+
+  --text-primary: #0f172a;
+  --text-secondary: #405067;
+  --text-muted: #5d6e87;
+  --text-on-accent: #ffffff;
+
+  --accent-blue: #2563eb;
+  --accent-blue-hover: #1d4ed8;
+  --accent-blue-soft: rgba(37, 99, 235, 0.1);
+  --accent-blue-border: rgba(37, 99, 235, 0.3);
+
+  --accent-violet: #7c3aed;
+  --accent-violet-hover: #6d28d9;
+  --accent-violet-soft: rgba(124, 58, 237, 0.1);
+  --accent-violet-border: rgba(124, 58, 237, 0.28);
+
+  --sig-high: #059669;
+  --sig-high-soft: rgba(5, 150, 105, 0.12);
+  --sig-unknown: #d97706;
+  --sig-unknown-soft: rgba(217, 119, 6, 0.12);
+
+  --status-success: #059669;
+  --status-success-soft: rgba(5, 150, 105, 0.1);
+  --status-warning: #b45309;
+  --status-warning-soft: rgba(217, 119, 6, 0.1);
+  --status-error: #dc2626;
+  --status-error-soft: rgba(220, 38, 38, 0.1);
+  --status-info: #2563eb;
+  --status-info-soft: rgba(37, 99, 235, 0.1);
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.12);
+  --shadow-focus: 0 0 0 2px var(--bg-app), 0 0 0 4px var(--accent-blue);
+}
